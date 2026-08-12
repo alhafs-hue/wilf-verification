@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "Verification programs for an upper bound for the type of a numerical semigroup"
+abstract: >-
+  Exhaustive verification, by enumeration over the Bras-Amoros tree, of the
+  assertions of Section 8 of the paper "An upper bound for the type of a
+  numerical semigroup, and a reduction of Wilf's conjecture".
+authors:
+  - family-names: Marashdeh
+    given-names: Mohammad F.
+    orcid: "https://orcid.org/0000-0003-2701-1167"
+    affiliation: "Department of Mathematics, Mutah University, Karak, Jordan"
+    email: marashdeh@mutah.edu.jo
+license: MIT
+version: 1.0.0
+date-released: 2026-08-13
+keywords:
+  - numerical semigroup
+  - Wilf's conjecture
+  - pseudo-Frobenius number
+  - Apery set
+references:
+  - type: article
+    title: >-
+      An upper bound for the type of a numerical semigroup, and a reduction of
+      Wilf's conjecture
+    authors:
+      - family-names: Marashdeh
+        given-names: Mohammad F.
+        orcid: "https://orcid.org/0000-0003-2701-1167"
+    year: 2026

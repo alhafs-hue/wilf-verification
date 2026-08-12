@@ -1,0 +1,8 @@
+genus <= 35 : 171202689 semigroups, 9559659 with t >= e
+  Conjecture sigma : 0 failures (min slack 0)
+  Conjecture R     : 0 failures (min slack 2)
+
+real	1m28.507s
+user	1m28.466s
+sys	0m0.008s
+(runtime 1m29s, single core; cc -O3 -DMAXG=35)

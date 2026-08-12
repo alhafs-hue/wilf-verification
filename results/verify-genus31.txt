@@ -1,0 +1,34 @@
+Verification of Sections 8 of
+  M. F. Marashdeh, "An upper bound for the type of a numerical
+  semigroup, and a reduction of Wilf's conjecture"
+
+genus range          : 1 <= g <= 31
+semigroups S != N    : 23663125
+counts vs A007323    : match
+
+assertion                                            failures
+-------------------------------------------------------------
+(V1)  W(S) >= 0                                             0
+(V2)  W = (e-t-1)n + sigma + Theta                          0
+(V3a) the bound (4.2), every s in L\{0}                     0
+(V3b) Min/Max Q_s as sets, every s, genus <= 22             0
+(V4)  t <= sum nu <= e-1+Xi <= e-1+Theta                    0
+(V5)  g + sigma <= e-1 + t(n-1)                             0
+(V6)  t <= e-1 + sigma            [Conjecture 4.9]          0
+(V7)  Theta >= sum_{i<=d} lam(f_i) [Conjecture 5.2]         0
+(V8)  m >= K+1, [l+1,F] in PF, sigma=0 <=> t=K              0
+(V9)  c=(t+1)n <=> symmetric or T_{m,k}                     0
+(V10) equality case on e>=t+1 and on c<=2m                  0
+(V11) W=0 <=> e=2 or T_{m,k}       [Conjecture 7.6]         0
+-------------------------------------------------------------
+
+statistics quoted in the paper
+  semigroups with t >= e            : 1304374
+  semigroups with t  = e            : 854639
+  semigroups with Theta = 0         : 23612
+  semigroups with Xi < Theta        : 23639031  (Xi = Theta in 24094)
+  min W over t >= e                 : 2  (least genus attaining it: 10)
+  min slack in Conjecture 4.9       : 0
+  min slack in Conjecture 5.2       : 2
+
+(runtime 3m59s, single core; cc -O3 -DMAXG=31 -DV3G=22)
